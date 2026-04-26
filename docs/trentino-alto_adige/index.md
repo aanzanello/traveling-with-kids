@@ -1,7 +1,7 @@
 # Trentino-Alto Adige
 
-../index.md
+[⬅ Back to regions](../index.md)
 
 ## Categories
 
-- agritur_fattorie_e_maneggi.md
+- [Agritur Fattorie E Maneggi](agritur_fattorie_e_maneggi.md)

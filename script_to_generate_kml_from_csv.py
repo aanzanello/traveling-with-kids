@@ -14,11 +14,10 @@ from dotenv import load_dotenv
 # =========================================================
 # DEFAULTS
 # =========================================================
-# NEW: if region/title not specified -> "unknown"
 DEFAULT_REGION_SLUG = "unknown"
 DEFAULT_REGION_TITLE = "unknown"
 
-CSV_ROOT_DIRNAME = "csv"     # where users drop CSVs
+CSV_ROOT_DIRNAME = "csv"     # users drop CSVs here
 DOCS_DIRNAME = "docs"
 KML_DIRNAME = "kml"
 
@@ -27,7 +26,6 @@ SLEEP_SECONDS_DEFAULT = 0.12
 
 GEOCODE_URL = "https://maps.googleapis.com/maps/api/geocode/json"
 
-# Bias
 REGION_BIAS = "it"
 LANGUAGE_BIAS = "it"
 
@@ -92,7 +90,6 @@ def detect_delimiter(sample: str) -> str:
 def find_csv_path(input_arg: str, region_slug: str) -> Path:
     """
     Resolve CSV path using these rules:
-
     1) If input_arg is a path and exists -> use it
     2) If exists under csv/<region_slug>/<input_arg> -> use it
     3) If exists under csv/<input_arg> -> use it
@@ -120,7 +117,7 @@ def find_csv_path(input_arg: str, region_slug: str) -> Path:
     )
 
 
-def list_region_csvs(region_slug: str) -> list[Path]:
+def list_region_csvs(region_slug: str) -> list:
     """
     Return all CSV files inside csv/<region_slug>/ (sorted).
     """
@@ -138,7 +135,7 @@ def list_region_csvs(region_slug: str) -> list[Path]:
 # =========================================================
 # CSV READER (Nome / Località)
 # =========================================================
-def read_places_csv(path: Path) -> list[dict]:
+def read_places_csv(path: Path) -> list:
     """
     Reads CSV with headers:
       Nome;Località   OR   Nome,Località
@@ -150,7 +147,7 @@ def read_places_csv(path: Path) -> list[dict]:
     delimiter = detect_delimiter(sample)
 
     reader = csv.DictReader(content.splitlines(), delimiter=delimiter)
-    rows: list[dict] = []
+    rows = []
     for raw in reader:
         nome = (raw.get("Nome") or raw.get("NOME") or "").strip()
         localita = (
@@ -206,11 +203,6 @@ def geocode(query: str, api_key: str) -> dict:
 
 
 def build_open_in_google_maps_url(place_name: str, place_id: str, fallback_query: str) -> str:
-    """
-    One-tap link that opens the Google Maps place page.
-    If place_id exists -> open exact place page.
-    Else -> normal search.
-    """
     if place_id:
         q = quote_plus(place_name or fallback_query or "place")
         pid = quote_plus(place_id)
@@ -220,9 +212,13 @@ def build_open_in_google_maps_url(place_name: str, place_id: str, fallback_query
 
 
 # =========================================================
-# DOCS (GitHub Pages list-first, multi-region)
+# DOCS (clickable links)
 # =========================================================
 def ensure_docs_root_index():
+    """
+    Root homepage for GitHub Pages (docs/index.md).
+    GitHub Pages looks for index.md in the publishing folder (/docs). [2](https://www.tutorialpedia.org/blog/multiple-markers-google-maps-embed-api/)[1](https://www.telemaco.it/blog/google-my-maps-importazione-luoghi/)
+    """
     DOCS_DIR.mkdir(parents=True, exist_ok=True)
     index_path = DOCS_DIR / "index.md"
     if index_path.exists():
@@ -237,15 +233,18 @@ def ensure_docs_root_index():
     )
 
 
-def upsert_region_link_in_root_index(region_slug: str):
+def upsert_region_link_in_root_index(region_slug: str, region_title: str):
     """
-    Add region link to docs/index.md if missing.
+    Add region as a CLICKABLE Markdown link in docs/index.md.
     """
     index_path = DOCS_DIR / "index.md"
     content = index_path.read_text(encoding="utf-8")
-    line = f"- {region_slug}/\n"
+
+    # clickable link to folder (folder serves index.md)
+    line = f"- [{region_title}]({region_slug}/)\n"
     if line in content:
         return
+
     if not content.endswith("\n"):
         content += "\n"
     content += line
@@ -261,28 +260,34 @@ def ensure_region_index(region_slug: str, region_title: str):
 
     region_index.write_text(
         f"# {region_title}\n\n"
-        "../index.md\n\n"
+        "[⬅ Back to regions](../index.md)\n\n"
         "## Categories\n\n",
         encoding="utf-8",
     )
 
 
-def upsert_category_link_in_region_index(region_slug: str, category_md_filename: str):
+def upsert_category_link_in_region_index(region_slug: str, category_md_filename: str, category_title: str):
+    """
+    Add category as a CLICKABLE Markdown link in docs/<region>/index.md.
+    """
     region_index = DOCS_DIR / region_slug / "index.md"
     content = region_index.read_text(encoding="utf-8")
-    line = f"- {category_md_filename}\n"
+
+    line = f"- [{category_title}]({category_md_filename})\n"
     if line in content:
         return
+
     if not content.endswith("\n"):
         content += "\n"
     content += line
     region_index.write_text(content, encoding="utf-8")
 
 
-def generate_category_markdown(region_title: str, category_title: str, items: list[dict], output_path: Path):
-    lines: list[str] = []
+def generate_category_markdown(region_slug: str, region_title: str, category_title: str, items: list, output_path: Path):
+    lines = []
     lines.append(f"# {category_title} — {region_title}\n\n")
-    lines.append("index.md | ../index.md\n\n")
+    lines.append(f"[⬅ Back to {region_title}](index.md)\n\n")
+    lines.append("[⬅ Back to regions](../index.md)\n\n")
     lines.append("Tap **Open in Google Maps** to open the full place page (photos/reviews/etc.).\n\n")
     lines.append("---\n\n")
 
@@ -292,7 +297,7 @@ def generate_category_markdown(region_title: str, category_title: str, items: li
         name = (it.get("name") or "").strip() or "(Unnamed)"
         loc = (it.get("localita") or "").strip()
         url = it.get("maps_url") or ""
-        link = url if url else ""
+        link = f"[Open in Google Maps]({url})" if url else ""
 
         if loc:
             lines.append(f"- **{name}** — {loc} — {link}\n")
@@ -311,7 +316,7 @@ def kml_text(parent: ET.Element, tag: str, text: str) -> ET.Element:
     return el
 
 
-def build_kml(items: list[dict], document_name: str) -> ET.ElementTree:
+def build_kml(items: list, document_name: str) -> ET.ElementTree:
     kml = ET.Element("kml", xmlns="http://www.opengis.net/kml/2.2")
     doc = ET.SubElement(kml, "Document")
     kml_text(doc, "name", document_name)
@@ -356,12 +361,6 @@ def parse_args():
 
 
 def compute_default_context(region_title: str, explicit_context: str) -> str:
-    """
-    If user specified --context, use it.
-    Otherwise:
-      - if region_title == 'unknown' -> use 'Italy'
-      - else -> '<Region Title>, Italy'
-    """
     if explicit_context.strip():
         return explicit_context.strip()
     if region_title.strip().lower() == "unknown":
@@ -369,19 +368,11 @@ def compute_default_context(region_title: str, explicit_context: str) -> str:
     return f"{region_title.strip()}, Italy"
 
 
-def process_one_csv(
-    api_key: str,
-    region_slug: str,
-    region_title: str,
-    context: str,
-    csv_path: Path,
-    sleep_s: float,
-    generate_kml: bool
-):
+def process_one_csv(api_key: str, region_slug: str, region_title: str, context: str,
+                    csv_path: Path, sleep_s: float, generate_kml: bool):
     category_stem = csv_path.stem
     category_title = category_stem.replace("_", " ").replace("-", " ").title()
 
-    # Ensure output folders exist
     (DOCS_DIR / region_slug).mkdir(parents=True, exist_ok=True)
     (KML_DIR / region_slug).mkdir(parents=True, exist_ok=True)
 
@@ -396,8 +387,8 @@ def process_one_csv(
         print("⚠️ No valid rows found (check headers Nome/Località). Skipping.")
         return
 
-    geocoded_log: list[dict] = []
-    ok_items: list[dict] = []
+    geocoded_log = []
+    ok_items = []
 
     for i, row in enumerate(rows, start=1):
         name = row.get("name", "")
@@ -407,7 +398,6 @@ def process_one_csv(
         query_full = ensure_context(query, context)
 
         res = geocode(query_full, api_key)
-
         place_id = res.get("place_id", "")
         maps_url = build_open_in_google_maps_url(
             place_name=name or query,
@@ -436,17 +426,17 @@ def process_one_csv(
 
         time.sleep(sleep_s)
 
-    # Write log
+    # log
     with open(log_path, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(geocoded_log[0].keys()))
         w.writeheader()
         w.writerows(geocoded_log)
 
-    # Write markdown
-    generate_category_markdown(region_title, category_title, ok_items, docs_category_path)
-    upsert_category_link_in_region_index(region_slug, docs_category_path.name)
+    # markdown pages
+    generate_category_markdown(region_slug, region_title, category_title, ok_items, docs_category_path)
+    upsert_category_link_in_region_index(region_slug, docs_category_path.name, category_title)
 
-    # Optional KML
+    # optional KML
     if generate_kml:
         kml_tree = build_kml(ok_items, document_name=f"{category_title} — {region_title}")
         kml_tree.write(kml_path, encoding="utf-8", xml_declaration=True)
@@ -467,14 +457,14 @@ def main():
 
     generate_kml = (not args.no_kml) and GENERATE_KML_DEFAULT
 
-    # Ensure base folders exist
+    # ensure base folders
     CSV_ROOT.mkdir(parents=True, exist_ok=True)
     DOCS_DIR.mkdir(parents=True, exist_ok=True)
     KML_DIR.mkdir(parents=True, exist_ok=True)
 
-    # Ensure docs indexes
+    # ensure docs root and region indexes + CLICKABLE region link
     ensure_docs_root_index()
-    upsert_region_link_in_root_index(region_slug)
+    upsert_region_link_in_root_index(region_slug, region_title)
     ensure_region_index(region_slug, region_title)
 
     if args.all:

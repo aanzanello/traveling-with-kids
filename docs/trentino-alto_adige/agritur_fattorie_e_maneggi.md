@@ -1,74 +1,76 @@
 # Agritur Fattorie E Maneggi — Trentino-Alto Adige
 
-index.md | ../index.md
+[⬅ Back to Trentino-Alto Adige](index.md)
+
+[⬅ Back to regions](../index.md)
 
 Tap **Open in Google Maps** to open the full place page (photos/reviews/etc.).
 
 ---
 
-- **Agrilife** — Vigo Lomaso — https://www.google.com/maps/search/?api=1&query=Agrilife&query_place_id=ChIJgYW1WTFrgkcR9zThFRHAD3s
-- **Agriranch** — Tuenno — https://www.google.com/maps/search/?api=1&query=Agriranch&query_place_id=ChIJs1muR6aLgkcR8TrOn2vxf5U
-- **Agritur Calcaìol** — Zell di Cognola — https://www.google.com/maps/search/?api=1&query=Agritur+Calca%C3%ACol&query_place_id=ChIJRX3A6tl2gkcRoyzNEaCzqt0
-- **Agritur Rincher** — Roncegno Terme — https://www.google.com/maps/search/?api=1&query=Agritur+Rincher&query_place_id=ChIJr1JPquKaeEcR1MMh7Wzj6b0
-- **Agua Biencia** — Pera di Fassa — https://www.google.com/maps/search/?api=1&query=Agua+Biencia&query_place_id=ChIJd2eErvJpeEcRGAe3Clk0N_8
-- **Allevamento del Mazaròl** — Canal San Bovo — https://www.google.com/maps/search/?api=1&query=Allevamento+del+Mazar%C3%B2l&query_place_id=ChIJ0VdUPwn1eEcRiXdON2lhjK8
-- **Aneghe Taneghe** — https://www.google.com/maps/search/?api=1&query=Aneghe+Taneghe&query_place_id=ChIJEVy27BF7gkcRezK2X0QzKn4
-- **Athabaska** — S. Lorenzo in Banale — https://www.google.com/maps/search/?api=1&query=Athabaska&query_place_id=ChIJ6_kE011pgkcRx7yF-gXxdmw
-- **Berry House** — Vigolo Vattaro — https://www.google.com/maps/search/?api=1&query=Berry+House&query_place_id=ChIJm0GrPXR1gkcRzoo_3ZySQbo
-- **Bontempelli** — Pellizzano — https://www.google.com/maps/search/?api=1&query=Bontempelli&query_place_id=ChIJE1DEZHBYgkcR3DdycAWkw4Q
-- **Bosc del Meneghì** — Pur, Ledro — https://www.google.com/maps/search/?api=1&query=Bosc+del+Menegh%C3%AC&query_place_id=ChIJoWedAlc9gkcR0QTgC--pu6U
-- **Broch** — Tonadico — https://www.google.com/maps/search/?api=1&query=Broch&query_place_id=ChIJp5myr234eEcRZMW3HIaBARc
-- **Cavalcailvento** — Cavedine — https://www.google.com/maps/search/?api=1&query=Cavalcailvento&query_place_id=ChIJs87-m6kSgkcRUDqRFYcJBwQ
-- **Coflari Ranch** — Ruffrè — https://www.google.com/maps/search/?api=1&query=Coflari+Ranch&query_place_id=ChIJ-5ryqWqFgkcRXpuK46G5Xn0
-- **Dalaip dai Pape** — Tonadico — https://www.google.com/maps/search/?api=1&query=Dalaip+dai+Pape&query_place_id=ChIJH38BSh_4eEcRKakfdi3SCjQ
-- **El Mas** — Moena — https://www.google.com/maps/search/?api=1&query=El+Mas&query_place_id=ChIJTbbKNR1meEcR-KtdQnLUlAQ
-- **En Galavra** — Comano Terme — https://www.google.com/maps/search/?api=1&query=En+Galavra&query_place_id=ChIJAcuC3J9rgkcRUCScrokJBwo
-- **Il Leprotto Bisestile** — Bosentino — https://www.google.com/maps/search/?api=1&query=Il+Leprotto+Bisestile&query_place_id=ChIJ-zfWeEyeeEcR3tBl6wsPAm0
-- **Il Ritorno** — San Lorenzo Dorsino — https://www.google.com/maps/search/?api=1&query=Il+Ritorno&query_place_id=ChIJZd9yYmZpgkcR6dFiZPB-s1U
-- **Il Sogno Cheyenne** — Baselga di Piné — https://www.google.com/maps/search/?api=1&query=Il+Sogno+Cheyenne&query_place_id=ChIJ8RdAngl4gkcRLuvOdk7PFjM
-- **Kaserbisn Hitt** — Fierozzo — https://www.google.com/maps/search/?api=1&query=Kaserbisn+Hitt&query_place_id=ChIJ2R4EPFSbeEcR1VJzFLFi6mA
-- **Kaserhof** — Renon — https://www.google.com/maps/search/?api=1&query=Kaserhof&query_place_id=ChIJtaWf3dWfgkcRdH6foPWsdUs
-- **La Fonte** — Folgaria — https://www.google.com/maps/search/?api=1&query=La+Fonte&query_place_id=ChIJ32UfbREKgkcR55HQ7dWCM9k
-- **La Trisa** — Giustino — https://www.google.com/maps/search/?api=1&query=La+Trisa&query_place_id=ChIJy4F-d1xDgkcREjDtBIkk3vI
-- **Le Mandre** — Bedollo — https://www.google.com/maps/search/?api=1&query=Le+Mandre&query_place_id=ChIJNUF18keCeEcRuGlGjSKRXJU
-- **Le Robie** — Brentonico — https://www.google.com/maps/search/?api=1&query=Le+Robie&query_place_id=ChIJKwvQSGoFgkcRIQ6D_HIJ-SE
-- **Le Vie degli Asini** — Fiavé — https://www.google.com/maps/search/?api=1&query=Le+Vie+degli+Asini&query_place_id=ChIJ5xB1GSQVgkcRrPa8GcCHeIQ
-- **Leitenhof** — Val di Vizze — https://www.google.com/maps/search/?api=1&query=Leitenhof&query_place_id=ChIJs1mr2p1UnUcR4SUU1lWN3Cg
-- **Malga Mortigola** — Brentonico — https://www.google.com/maps/search/?api=1&query=Malga+Mortigola&query_place_id=ChIJD_obYNUagkcRRzdSTymrtN8
-- **Malga Riondera** — Ala — https://www.google.com/maps/search/?api=1&query=Malga+Riondera&query_place_id=ChIJ18IMrwEEgkcRFNMqt4KR2Hs
-- **Maneggio Agostini** — Tavon di Coredo — https://www.google.com/maps/search/?api=1&query=Maneggio+Agostini&query_place_id=EiFWaWEgVGF2b24sIDM4MDEwIENvcmVkbyBUTiwgSXRhbHkiLiosChQKEgl5B4G52IiCRxHbHMy_2dyuUxIUChIJeVyZVtiIgkcRuooLIH0fQY4
-- **Maneggio Dallapiccola** — Baselga di Piné — https://www.google.com/maps/search/?api=1&query=Maneggio+Dallapiccola&query_place_id=ChIJ2YBtGI-CeEcRZ1lkS_hblhE
-- **Maso al Sole** — Civezzano — https://www.google.com/maps/search/?api=1&query=Maso+al+Sole&query_place_id=ChIJ6w-8A8J3gkcR7oGY9yEocLE
-- **Maso Celesta** — Vermiglio — https://www.google.com/maps/search/?api=1&query=Maso+Celesta&query_place_id=ChIJVwCiXeVWgkcRyvNibhOUPpM
-- **Maso del Sole** — Vattaro — https://www.google.com/maps/search/?api=1&query=Maso+del+Sole&query_place_id=ChIJAR3Qd-yfeEcRMQcidDe0CMw
-- **Maso delle Erbe** — Tesero — https://www.google.com/maps/search/?api=1&query=Maso+delle+Erbe&query_place_id=ChIJs6aiRRdjeEcRU0xVkftEQxY
-- **Maso Eden** — Cavedine — https://www.google.com/maps/search/?api=1&query=Maso+Eden&query_place_id=ChIJly9WxawSgkcRXLcGWhv25yg
-- **Maso Gstatschhof** — Castelrotto / Alpe di Siusi — https://www.google.com/maps/search/?api=1&query=Maso+Gstatschhof&query_place_id=ChIJo16-YSxzeEcRsP9xjkGIdCU
-- **Maso Guez** — Folgaria — https://www.google.com/maps/search/?api=1&query=Maso+Guez&query_place_id=ChIJD3QUNGCheEcRvnxLr__3Boc
-- **Maso Kofler zwischen den Wänden** — Acereto — https://www.google.com/maps/search/?api=1&query=Maso+Kofler+zwischen+den+W%C3%A4nden&query_place_id=ChIJA747JjPzd0cRno23_sBT_hs
-- **Maso Lechnerhof** — Braies — https://www.google.com/maps/search/?api=1&query=Maso+Lechnerhof&query_place_id=ChIJS3ncZs8oeEcRc0Fr0w5rEoE
-- **Maso Lena** — Predazzo — https://www.google.com/maps/search/?api=1&query=Maso+Lena&query_place_id=ChIJJZbZR_ZjeEcRVWur785gsqs
-- **Maso Naranch** — Val di Gresta — https://www.google.com/maps/search/?api=1&query=Maso+Naranch&query_place_id=ChIJBwtI0ZcPgkcR-lskuG1skhs
-- **Maso Oberniederhof** — Val Senales — https://www.google.com/maps/search/?api=1&query=Maso+Oberniederhof&query_place_id=ChIJi8n4az7bgkcR2BOXEV6ZdVk
-- **Mesnerhof** — Avelengo — https://www.google.com/maps/search/?api=1&query=Mesnerhof&query_place_id=ChIJh1wb-ZS8gkcR9zolJAmGdIA
-- **Mudlerhof** — Valle di Casies — https://www.google.com/maps/search/?api=1&query=Mudlerhof&query_place_id=ChIJj-4NFkWHd0cRjQ-FtQvwGvs
-- **Oberhof** — Val d’Ultimo — https://www.google.com/maps/search/?api=1&query=Oberhof&query_place_id=ChIJj-KENEHrgkcR3q8PKzhn7aM
-- **Obermichelerhof** — Verano — https://www.google.com/maps/search/?api=1&query=Obermichelerhof&query_place_id=ChIJG6_f5uCigkcR_DDqUZR8y_0
-- **Osteria Redebus** — Palù del Fersina — https://www.google.com/maps/search/?api=1&query=Osteria+Redebus&query_place_id=ChIJLwwu4WiDeEcR0Pv8KIBzbXw
-- **Profumi di Campagna** — Cimone — https://www.google.com/maps/search/?api=1&query=Profumi+di+Campagna&query_place_id=ChIJlQnDubQMgkcRq1jTZJJhKwc
-- **Prà dei Aseni** — Baselga del Bondone — https://www.google.com/maps/search/?api=1&query=Pr%C3%A0+dei+Aseni&query_place_id=ChIJKyJYKcJxgkcRgR1uLogJByY
-- **Raingut** — Tesimo — https://www.google.com/maps/search/?api=1&query=Raingut&query_place_id=ChIJIULVnUyWgkcRgQdTwPFwqYY
-- **Ranch Ünterstol** — Palù del Fersina — https://www.google.com/maps/search/?api=1&query=Ranch+%C3%9Cnterstol&query_place_id=ChIJGbSpoTOFeEcRk9sAxwhsNcI
-- **Reierhof** — S. Maddalena, Valle di Casies — https://www.google.com/maps/search/?api=1&query=Reierhof&query_place_id=ChIJIflSgiqHd0cRHIFnzjITars
-- **Schnagererhof** — St. Andrea, Bressanone — https://www.google.com/maps/search/?api=1&query=Schnagererhof&query_place_id=ChIJl7ZWavwPeEcRxDAvo4GFOvg
-- **Schötzerhof** — Meltina — https://www.google.com/maps/search/?api=1&query=Sch%C3%B6tzerhof&query_place_id=ChIJecChiw-YgkcRj3Jm0lWLJLg
-- **Silpaca** — Cembra — https://www.google.com/maps/search/?api=1&query=Silpaca&query_place_id=ChIJV1OOlp55gkcRCQbf_A_Kr3M
-- **Solasna** — S. Giacomo, Caldes — https://www.google.com/maps/search/?api=1&query=Solasna&query_place_id=ChIJ_T0zGaaMgkcRfI5XaFCwmD0
-- **Soto al Croz** — Lavarone — https://www.google.com/maps/search/?api=1&query=Soto+al+Croz&query_place_id=ChIJs9aa2x6ieEcREd9Y80sFwEQ
-- **Sunny Ranch** — Cavareno — https://www.google.com/maps/search/?api=1&query=Sunny+Ranch&query_place_id=ChIJETimW72PgkcRPhrDNaJ37-A
-- **Tinglerhof** — Frassilongo — https://www.google.com/maps/search/?api=1&query=Tinglerhof&query_place_id=ChIJLYu4i36ceEcROrRhMA5BauQ
-- **Troticoltura Armanini** — Storo — https://www.google.com/maps/search/?api=1&query=Troticoltura+Armanini&query_place_id=ChIJ43DhYoglgkcRE4nauluhcbY
-- **Van Spitz** — Fierozzo — https://www.google.com/maps/search/?api=1&query=Van+Spitz&query_place_id=ChIJX1ZiaEuDeEcRxkGoloN2z5I
-- **Volpaia** — Vermiglio — https://www.google.com/maps/search/?api=1&query=Volpaia&query_place_id=ChIJK1rQTrxXgkcRQLCokcWY8x8
-- **Weiss** — Vigo di Fassa — https://www.google.com/maps/search/?api=1&query=Weiss&query_place_id=ChIJe6qq3jRveEcR93oL2vmVMLM
-- **Wietererhof** — San Genesio — https://www.google.com/maps/search/?api=1&query=Wietererhof&query_place_id=ChIJ03nuid-egkcRUYtJGeVC9oI
+- **Agrilife** — Vigo Lomaso — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Agrilife&query_place_id=ChIJgYW1WTFrgkcR9zThFRHAD3s)
+- **Agriranch** — Tuenno — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Agriranch&query_place_id=ChIJs1muR6aLgkcR8TrOn2vxf5U)
+- **Agritur Calcaìol** — Zell di Cognola — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Agritur+Calca%C3%ACol&query_place_id=ChIJRX3A6tl2gkcRoyzNEaCzqt0)
+- **Agritur Rincher** — Roncegno Terme — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Agritur+Rincher&query_place_id=ChIJr1JPquKaeEcR1MMh7Wzj6b0)
+- **Agua Biencia** — Pera di Fassa — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Agua+Biencia&query_place_id=ChIJd2eErvJpeEcRGAe3Clk0N_8)
+- **Allevamento del Mazaròl** — Canal San Bovo — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Allevamento+del+Mazar%C3%B2l&query_place_id=ChIJ0VdUPwn1eEcRiXdON2lhjK8)
+- **Aneghe Taneghe** — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Aneghe+Taneghe&query_place_id=ChIJEVy27BF7gkcRezK2X0QzKn4)
+- **Athabaska** — S. Lorenzo in Banale — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Athabaska&query_place_id=ChIJ6_kE011pgkcRx7yF-gXxdmw)
+- **Berry House** — Vigolo Vattaro — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Berry+House&query_place_id=ChIJm0GrPXR1gkcRzoo_3ZySQbo)
+- **Bontempelli** — Pellizzano — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Bontempelli&query_place_id=ChIJE1DEZHBYgkcR3DdycAWkw4Q)
+- **Bosc del Meneghì** — Pur, Ledro — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Bosc+del+Menegh%C3%AC&query_place_id=ChIJoWedAlc9gkcR0QTgC--pu6U)
+- **Broch** — Tonadico — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Broch&query_place_id=ChIJp5myr234eEcRZMW3HIaBARc)
+- **Cavalcailvento** — Cavedine — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Cavalcailvento&query_place_id=ChIJs87-m6kSgkcRUDqRFYcJBwQ)
+- **Coflari Ranch** — Ruffrè — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Coflari+Ranch&query_place_id=ChIJ-5ryqWqFgkcRXpuK46G5Xn0)
+- **Dalaip dai Pape** — Tonadico — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Dalaip+dai+Pape&query_place_id=ChIJH38BSh_4eEcRKakfdi3SCjQ)
+- **El Mas** — Moena — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=El+Mas&query_place_id=ChIJTbbKNR1meEcR-KtdQnLUlAQ)
+- **En Galavra** — Comano Terme — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=En+Galavra&query_place_id=ChIJAcuC3J9rgkcRUCScrokJBwo)
+- **Il Leprotto Bisestile** — Bosentino — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Il+Leprotto+Bisestile&query_place_id=ChIJ-zfWeEyeeEcR3tBl6wsPAm0)
+- **Il Ritorno** — San Lorenzo Dorsino — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Il+Ritorno&query_place_id=ChIJZd9yYmZpgkcR6dFiZPB-s1U)
+- **Il Sogno Cheyenne** — Baselga di Piné — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Il+Sogno+Cheyenne&query_place_id=ChIJ8RdAngl4gkcRLuvOdk7PFjM)
+- **Kaserbisn Hitt** — Fierozzo — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Kaserbisn+Hitt&query_place_id=ChIJ2R4EPFSbeEcR1VJzFLFi6mA)
+- **Kaserhof** — Renon — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Kaserhof&query_place_id=ChIJtaWf3dWfgkcRdH6foPWsdUs)
+- **La Fonte** — Folgaria — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=La+Fonte&query_place_id=ChIJ32UfbREKgkcR55HQ7dWCM9k)
+- **La Trisa** — Giustino — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=La+Trisa&query_place_id=ChIJy4F-d1xDgkcREjDtBIkk3vI)
+- **Le Mandre** — Bedollo — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Le+Mandre&query_place_id=ChIJNUF18keCeEcRuGlGjSKRXJU)
+- **Le Robie** — Brentonico — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Le+Robie&query_place_id=ChIJKwvQSGoFgkcRIQ6D_HIJ-SE)
+- **Le Vie degli Asini** — Fiavé — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Le+Vie+degli+Asini&query_place_id=ChIJ5xB1GSQVgkcRrPa8GcCHeIQ)
+- **Leitenhof** — Val di Vizze — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Leitenhof&query_place_id=ChIJs1mr2p1UnUcR4SUU1lWN3Cg)
+- **Malga Mortigola** — Brentonico — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Malga+Mortigola&query_place_id=ChIJD_obYNUagkcRRzdSTymrtN8)
+- **Malga Riondera** — Ala — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Malga+Riondera&query_place_id=ChIJ18IMrwEEgkcRFNMqt4KR2Hs)
+- **Maneggio Agostini** — Tavon di Coredo — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Maneggio+Agostini&query_place_id=EiFWaWEgVGF2b24sIDM4MDEwIENvcmVkbyBUTiwgSXRhbHkiLiosChQKEgl5B4G52IiCRxHbHMy_2dyuUxIUChIJeVyZVtiIgkcRuooLIH0fQY4)
+- **Maneggio Dallapiccola** — Baselga di Piné — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Maneggio+Dallapiccola&query_place_id=ChIJ2YBtGI-CeEcRZ1lkS_hblhE)
+- **Maso al Sole** — Civezzano — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Maso+al+Sole&query_place_id=ChIJ6w-8A8J3gkcR7oGY9yEocLE)
+- **Maso Celesta** — Vermiglio — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Maso+Celesta&query_place_id=ChIJVwCiXeVWgkcRyvNibhOUPpM)
+- **Maso del Sole** — Vattaro — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Maso+del+Sole&query_place_id=ChIJAR3Qd-yfeEcRMQcidDe0CMw)
+- **Maso delle Erbe** — Tesero — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Maso+delle+Erbe&query_place_id=ChIJs6aiRRdjeEcRU0xVkftEQxY)
+- **Maso Eden** — Cavedine — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Maso+Eden&query_place_id=ChIJly9WxawSgkcRXLcGWhv25yg)
+- **Maso Gstatschhof** — Castelrotto / Alpe di Siusi — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Maso+Gstatschhof&query_place_id=ChIJo16-YSxzeEcRsP9xjkGIdCU)
+- **Maso Guez** — Folgaria — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Maso+Guez&query_place_id=ChIJD3QUNGCheEcRvnxLr__3Boc)
+- **Maso Kofler zwischen den Wänden** — Acereto — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Maso+Kofler+zwischen+den+W%C3%A4nden&query_place_id=ChIJA747JjPzd0cRno23_sBT_hs)
+- **Maso Lechnerhof** — Braies — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Maso+Lechnerhof&query_place_id=ChIJS3ncZs8oeEcRc0Fr0w5rEoE)
+- **Maso Lena** — Predazzo — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Maso+Lena&query_place_id=ChIJJZbZR_ZjeEcRVWur785gsqs)
+- **Maso Naranch** — Val di Gresta — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Maso+Naranch&query_place_id=ChIJBwtI0ZcPgkcR-lskuG1skhs)
+- **Maso Oberniederhof** — Val Senales — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Maso+Oberniederhof&query_place_id=ChIJi8n4az7bgkcR2BOXEV6ZdVk)
+- **Mesnerhof** — Avelengo — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Mesnerhof&query_place_id=ChIJh1wb-ZS8gkcR9zolJAmGdIA)
+- **Mudlerhof** — Valle di Casies — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Mudlerhof&query_place_id=ChIJj-4NFkWHd0cRjQ-FtQvwGvs)
+- **Oberhof** — Val d’Ultimo — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Oberhof&query_place_id=ChIJj-KENEHrgkcR3q8PKzhn7aM)
+- **Obermichelerhof** — Verano — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Obermichelerhof&query_place_id=ChIJG6_f5uCigkcR_DDqUZR8y_0)
+- **Osteria Redebus** — Palù del Fersina — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Osteria+Redebus&query_place_id=ChIJLwwu4WiDeEcR0Pv8KIBzbXw)
+- **Profumi di Campagna** — Cimone — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Profumi+di+Campagna&query_place_id=ChIJlQnDubQMgkcRq1jTZJJhKwc)
+- **Prà dei Aseni** — Baselga del Bondone — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Pr%C3%A0+dei+Aseni&query_place_id=ChIJKyJYKcJxgkcRgR1uLogJByY)
+- **Raingut** — Tesimo — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Raingut&query_place_id=ChIJIULVnUyWgkcRgQdTwPFwqYY)
+- **Ranch Ünterstol** — Palù del Fersina — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Ranch+%C3%9Cnterstol&query_place_id=ChIJGbSpoTOFeEcRk9sAxwhsNcI)
+- **Reierhof** — S. Maddalena, Valle di Casies — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Reierhof&query_place_id=ChIJIflSgiqHd0cRHIFnzjITars)
+- **Schnagererhof** — St. Andrea, Bressanone — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Schnagererhof&query_place_id=ChIJl7ZWavwPeEcRxDAvo4GFOvg)
+- **Schötzerhof** — Meltina — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Sch%C3%B6tzerhof&query_place_id=ChIJecChiw-YgkcRj3Jm0lWLJLg)
+- **Silpaca** — Cembra — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Silpaca&query_place_id=ChIJV1OOlp55gkcRCQbf_A_Kr3M)
+- **Solasna** — S. Giacomo, Caldes — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Solasna&query_place_id=ChIJ_T0zGaaMgkcRfI5XaFCwmD0)
+- **Soto al Croz** — Lavarone — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Soto+al+Croz&query_place_id=ChIJs9aa2x6ieEcREd9Y80sFwEQ)
+- **Sunny Ranch** — Cavareno — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Sunny+Ranch&query_place_id=ChIJETimW72PgkcRPhrDNaJ37-A)
+- **Tinglerhof** — Frassilongo — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Tinglerhof&query_place_id=ChIJLYu4i36ceEcROrRhMA5BauQ)
+- **Troticoltura Armanini** — Storo — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Troticoltura+Armanini&query_place_id=ChIJ43DhYoglgkcRE4nauluhcbY)
+- **Van Spitz** — Fierozzo — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Van+Spitz&query_place_id=ChIJX1ZiaEuDeEcRxkGoloN2z5I)
+- **Volpaia** — Vermiglio — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Volpaia&query_place_id=ChIJK1rQTrxXgkcRQLCokcWY8x8)
+- **Weiss** — Vigo di Fassa — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Weiss&query_place_id=ChIJe6qq3jRveEcR93oL2vmVMLM)
+- **Wietererhof** — San Genesio — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Wietererhof&query_place_id=ChIJ03nuid-egkcRUYtJGeVC9oI)
