@@ -1,7 +1,7 @@
-# Traveling With Kids – Trentino Alto Adige
+# Traveling With Kids
 
-Browse categories, then tap **Open in Google Maps** to view the full place page (photos, reviews, opening hours, etc.).
+Choose a region, then browse categories and tap **Open in Google Maps** to view the full place page (photos, reviews, opening hours, etc.).
 
-## Categories
+## Regions
 
-- [Agritur Fattorie E Maneggi](agritur_fattorie_e_maneggi.md)
+- trentino-alto_adige/
