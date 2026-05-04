@@ -4,4 +4,4 @@ Choose a region, then browse categories and tap **Open in Google Maps** to view 
 
 ## Regions
 
-- [Trentino-Alto Adige](trentino-alto_adige/)
+- [Trentino Alto Adige](trentino-alto-adige/)

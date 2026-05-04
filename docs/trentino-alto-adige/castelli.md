@@ -1,0 +1,47 @@
+# Castelli — Trentino Alto Adige
+
+[⬅ Back to Trentino Alto Adige](index.md)
+
+[⬅ Back to regions](../index.md)
+
+Tap **Open in Google Maps** to open the full place page (photos/reviews/etc.).
+
+---
+
+- **Castel Belasi** — Val di Non — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Belasi&query_place_id=ChIJb9KrRqxjgkcR3sWH5E_5Buc)
+- **Castel Beseno** — Besenello, Vallagarina — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Beseno&query_place_id=ChIJwwNNVgkLgkcRlZciSnV1MtM)
+- **Castel Caldes** — Val di Sole — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Caldes&query_place_id=ChIJIZEcgu73gkcRzMZHBXx3n0U)
+- **Castel Campo** — Comano Terme — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Campo&query_place_id=ChIJS61Ii-BqgkcR9JazCdmaZNA)
+- **Castel Coira** — Sluderno, Val Venosta — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Coira&query_place_id=ChIJ8aQfHsEhg0cRgUiEvfE15Dw)
+- **Castel Drena** — Drena — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Drena&query_place_id=ChIJrb3Ai-ITgkcR83KlvWw7Vs8)
+- **Castel Firmiano** — Bolzano — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Firmiano&query_place_id=ChIJ9-dNEhOcgkcRLnGnerTzbvI)
+- **Castel Giovo** — San Leonardo in Passiria — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Giovo&query_place_id=ChIJHX5j7mGxgkcR4SZ0ed140Rk)
+- **Castel Ivano** — Valsugana — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Ivano&query_place_id=ChIJnxnWTCCSeEcR5fMcabf36-Q)
+- **Castel Juval** — Castelbello-Ciardes, Val Venosta — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Juval&query_place_id=ChIJuRKexnnBgkcR4BdqSqSaWQE)
+- **Castel Lebenberg** — Cermes, Merano — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Lebenberg&query_place_id=ChIJz2mqao--gkcRpqI_BoUM7uU)
+- **Castel Mareccio** — Bolzano — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Mareccio&query_place_id=ChIJmQuauXyegkcRpFhU9oieTpA)
+- **Castel Monguelfo** — Monguelfo, Val Pusteria — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Monguelfo&query_place_id=ChIJqeY0niPVeUcRb-YDgVR3XHU)
+- **Castel Noarna** — Nogaredo, Vallagarina — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Noarna&query_place_id=ChIJh8xeAy0MgkcR_M8ano7kMDk)
+- **Castel Pietra** — Calliano, Vallagarina — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Pietra&query_place_id=ChIJ1XAVc74LgkcRydEk-luFg5Y)
+- **Castel Presule** — Fiè allo Sciliar — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Presule&query_place_id=ChIJHXK-iolzeEcRWoF366togwU)
+- **Castel Rodengo** — Rodengo, Valle Isarco — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Rodengo&query_place_id=ChIJoyjVd18DeEcRh5_1g0WWljY)
+- **Castel Roncolo** — Bolzano — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Roncolo&query_place_id=ChIJIX_Y_VuegkcRgLWt4hiq0B4)
+- **Castel San Giovanni** — Bondone, Lago d’Idro — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+San+Giovanni&query_place_id=ChIJ9RfCtv4lgkcRVp0Z8ftqhbI)
+- **Castel Stenico** — Giudicarie — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Stenico&query_place_id=ChIJAZ_jRshrgkcRFcKfsQKyZ9U)
+- **Castel Tasso** — Vipiteno — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Tasso&query_place_id=ChIJjXqsB1JTnUcRfIVjdO6YUhM)
+- **Castel Thun** — Val di Non — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Thun&query_place_id=ChIJ3bOnOMdigkcRCkqMw_Z_9ng)
+- **Castel Tirolo** — Tirolo, Merano — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Tirolo&query_place_id=ChIJm4Fjrmy5gkcRjWiv4QGYnHw)
+- **Castel Toblino** — Valle dei Laghi — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Toblino&query_place_id=ChIJlQwOLhttgkcRJa2Ipyazjz8)
+- **Castel Trostburg** — Ponte Gardena — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Trostburg&query_place_id=ChIJd92cOoELeEcRORifqSNwisU)
+- **Castel Valer** — Tassullo, Val di Non — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Valer&query_place_id=ChIJaTTACnGJgkcRVPOt3xV0je0)
+- **Castel Wolfsthurn** — Mareta, Racines — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castel+Wolfsthurn&query_place_id=ChIJDW2NPldNnUcRfdQHU1J9tgk)
+- **Castello del Buonconsiglio** — Trento — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castello+del+Buonconsiglio&query_place_id=ChIJUZjEhsp2gkcRtqPZ_MX6mc0)
+- **Castello di Arco** — Arco, Garda Trentino — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castello+di+Arco&query_place_id=ChIJtXWmeeITgkcRj1a-B9TfNnc)
+- **Castello di Avio** — Avio, Vallagarina — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castello+di+Avio&query_place_id=ChIJNTrGRJ8DgkcRzhBnNq4_GEc)
+- **Castello di Rovereto** — Rovereto — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castello+di+Rovereto&query_place_id=ChIJwSR5fLYOgkcRyRpxXcjKYoI)
+- **Castello di Scena** — Scena, Merano — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castello+di+Scena&query_place_id=ChIJXQA4WcS7gkcRc7bDyRZYKVs)
+- **Castello di Tures** — Campo Tures — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castello+di+Tures&query_place_id=ChIJAfSQGxXzd0cRxCTDAgFSbF4)
+- **Castello di Velturno** — Velturno — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castello+di+Velturno&query_place_id=ChIJB2WrPhwPeEcRwqMWZHe6up0)
+- **Castello San Michele** — Ossana, Val di Sole — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Castello+San+Michele&query_place_id=ChIJIZEcgu73gkcRzMZHBXx3n0U)
+- **Forte di Fortezza** — Fortezza, Valle Isarco — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Forte+di+Fortezza&query_place_id=ChIJsfS48wkEeEcRUUFfRqYI_Tw)
+- **Hofburg Bressanone** — Bressanone — [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Hofburg+Bressanone&query_place_id=ChIJV8Z6H2sFeEcRrfh2lTCyluc)
